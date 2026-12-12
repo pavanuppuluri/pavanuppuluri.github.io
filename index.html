@@ -32,10 +32,10 @@ min-height:100vh;
 /* --- REFINED SIDEBAR --- */
 
 .sidebar {
-  width: 340px; /* Adjusted to 340px to fit name */
+  width: 380px; /* Adjusted to fit profile picture, name, and title cleanly */
   background: var(--sidebar-bg);
   color: white;
-  padding: 50px 30px;
+  padding: 50px 28px;
   position: sticky;
   top: 0;
   height: 100vh;
@@ -55,35 +55,46 @@ min-height:100vh;
   scrollbar-width: none;
 }
 
-.profile-avatar {
-  width: 92px;
-  height: 92px;
+.sidebar .header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 35px;
+}
+
+.profile-pic {
+  width: 66px;
+  height: 66px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center top;
   border: 2px solid var(--accent-blue);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-  margin-bottom: 16px;
-  display: block;
+  flex-shrink: 0;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
 }
 
 .sidebar h1 {
   margin: 0;
-  font-size: 22px;
+  font-size: 19px;
   font-family: 'Poppins', sans-serif;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
   line-height: 1.2;
   white-space: nowrap; /* Keeps name on single line */
 }
 
 .sidebar p.role {
   color: var(--accent-blue);
-  font-size: 14px;
+  font-size: 12px;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-top: 8px;
-  margin-bottom: 35px;
+  letter-spacing: 0.8px;
+  margin-top: 6px;
+  margin-bottom: 0;
   font-weight: 600;
+  line-height: 1.3;
 }
 
 /* Navigation Links */
@@ -540,9 +551,11 @@ grid-template-columns:1fr;
 
   <aside class="sidebar">
     <div class="header">
-      <img src="1786270836156.png" alt="Pavan Kumar Uppuluri" class="profile-avatar">
-      <h1>Pavan Kumar Uppuluri</h1>
-      <p class="role">Senior Engineering Manager <br> <span style="color: #e2e8f0; font-size: 12px; font-weight: 400; text-transform: none;">CBRE</span></p>
+      <img src="1786270836156.png" alt="Pavan Kumar Uppuluri" class="profile-pic">
+      <div class="header-info">
+        <h1>Pavan Kumar Uppuluri</h1>
+        <p class="role">Senior Engineering Manager <br> <span style="color: #e2e8f0; font-size: 12px; font-weight: 400; text-transform: none;">CBRE</span></p>
+      </div>
     </div>
 
     <nav class="nav">
@@ -652,15 +665,37 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <ul>
 <li>Built and led a high-performing engineering team at ServiceNow, fostering a culture of excellence and ownership.</li>
 <li>Implemented structured OKRs and career development programs to strengthen performance and growth.</li>
-<li>Achieved an <strong>80% promotion rate</strong> (8 of 10 engineers) through focused mentorship and leadership development...</li>
+<li>Achieved an <strong>80% promotion rate</strong> (8 of 10 engineers) through focused mentorship and leadership development.</li>
+<li>Maintained <strong>100% team retention</strong> while delivering key strategic initiatives supporting company growth.</li>
 </ul>
 </div>
+
+<div class="card">
+<h3><i class="fa-solid fa-diagram-project"></i> Platform Modernization</h3>
+<ul>
+<li>Led modernization of the PUMA platform at JPMorgan Chase, transitioning from a monolithic architecture to microservices.</li>
+<li>Strengthened platform reliability and operational resilience through the new architecture.</li>
+<li>Significantly reduced SLA breaches, <strong>avoiding thousands of dollars in regulatory fines.</strong></li>
+<li>Enabled faster onboarding of new customers, <strong>unlocking additional revenue growth.</strong></li>
+</ul>
 </div>
-</section>
 
-</main>
-
+<div class="card">
+<h3><i class="fa-solid fa-database"></i> Operational Excellence</h3>
+<ul>
+<li>Built and optimized high-performance distributed <strong>platforms processing millions of transactions</strong>, ensuring resilience, reliability, and business continuity.</li>
+<li>Example: <strong>PUMA Platform</strong> in JP Morgan Chase, <strong>Prepack Logistics Solution</strong> in GAP Inc, <strong>CRM</strong> in ServiceNow</li>  
+</ul>
 </div>
 
-</body>
-</html>
+
+<div class="card">
+<h3><i class="fa-solid fa-arrows-rotate"></i> Agile Leadership</h3>
+<ul>
+<li>Led <strong>agile transformation</strong> within the engineering team, serving as SCRUM Master.</li>
+<li>Institutionalized sprint planning, retrospectives, and continuous feedback loops.</li>
+<li>Delivered a <strong>broad portfolio of initiatives</strong> through disciplined agile planning and execution.</li>
+<li>Strengthened team collaboration, accountability, and delivery predictability.</li>
+<li>Improved release quality and engineering productivity through continuous improvement.</li>
+</ul>
+</div>
