@@ -430,6 +430,20 @@ margin:0;
   font-weight: 700;
 }
 .insight-column h3 i { color: #2563eb; font-size: 16px; flex: none; }
+.insight-column h3 .insight-view-all {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.insight-column h3 .insight-view-all:hover { color: #1e40af; text-decoration: underline; }
+.insight-column h3 .insight-view-all i { color: currentColor; font-size: 10px; }
 .insight-viewport {
   height: 232px;
   overflow: hidden;
@@ -745,9 +759,9 @@ grid-template-columns:1fr;
       
       <div class="nav-group sidebar-articles">
         <a href="#articles" class="nav-item" style="font-weight: 600;"><i class="fa-solid fa-book-open"></i> Articles</a>
-        <a href="#articles-system-design" class="nav-item"><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</a>
-        <a href="#articles-leadership" class="nav-item"><i class="fa-solid fa-users-gear"></i> Leadership</a>
-        <a href="#articles-ai" class="nav-item"><i class="fa-solid fa-brain"></i> AI</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-system-design"><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-leadership"><i class="fa-solid fa-users-gear"></i> Leadership</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-ai"><i class="fa-solid fa-brain"></i> AI</a>
       </div>
     </nav>
 
@@ -780,15 +794,15 @@ grid-template-columns:1fr;
   <p class="whats-new-subheading">My thoughts on System Design, Software Architecture, Engineering Leadership and AI.</p>
   <div class="insights-columns">
     <section class="insight-column" aria-label="System Design and Architecture articles">
-      <h3><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</h3>
+      <h3><i class="fa-solid fa-gears"></i> System Design &amp; Architecture <a class="insight-view-all article-tab-jump" href="#articles" data-tab-target="articles-system-design">View all <i class="fa-solid fa-arrow-right"></i></a></h3>
       <div class="insight-viewport"><div id="insightSystemTrack" class="insight-track"></div></div>
     </section>
     <section class="insight-column" aria-label="Leadership articles">
-      <h3><i class="fa-solid fa-users-gear"></i> Leadership</h3>
+      <h3><i class="fa-solid fa-users-gear"></i> Leadership <a class="insight-view-all article-tab-jump" href="#articles" data-tab-target="articles-leadership">View all <i class="fa-solid fa-arrow-right"></i></a></h3>
       <div class="insight-viewport"><div id="insightLeadershipTrack" class="insight-track"></div></div>
     </section>
     <section class="insight-column" aria-label="AI articles">
-      <h3><i class="fa-solid fa-brain"></i> AI</h3>
+      <h3><i class="fa-solid fa-brain"></i> AI <a class="insight-view-all article-tab-jump" href="#articles" data-tab-target="articles-ai">View all <i class="fa-solid fa-arrow-right"></i></a></h3>
       <div class="insight-viewport"><div id="insightAiTrack" class="insight-track"></div></div>
     </section>
   </div>
@@ -1417,17 +1431,31 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 </div>
 
 <script>
+function activateArticleTab(targetId) {
+  const targetTab = document.querySelector('.article-tab[data-tab="' + targetId + '"]');
+  if (!targetTab) return;
+  document.querySelectorAll('.article-tab').forEach(item => {
+    const selected = item === targetTab;
+    item.classList.toggle('active', selected);
+    item.setAttribute('aria-selected', selected ? 'true' : 'false');
+  });
+  document.querySelectorAll('.article-tab-panel').forEach(panel => {
+    panel.classList.toggle('active', panel.id === targetId);
+  });
+}
+
 document.querySelectorAll('.article-tab').forEach(tab => {
-  tab.addEventListener('click', () => {
-    const targetId = tab.dataset.tab;
-    document.querySelectorAll('.article-tab').forEach(item => {
-      const selected = item === tab;
-      item.classList.toggle('active', selected);
-      item.setAttribute('aria-selected', selected ? 'true' : 'false');
-    });
-    document.querySelectorAll('.article-tab-panel').forEach(panel => {
-      panel.classList.toggle('active', panel.id === targetId);
-    });
+  tab.addEventListener('click', () => activateArticleTab(tab.dataset.tab));
+});
+
+document.querySelectorAll('.article-tab-jump').forEach(link => {
+  link.addEventListener('click', event => {
+    const targetId = link.dataset.tabTarget;
+    if (!targetId) return;
+    event.preventDefault();
+    activateArticleTab(targetId);
+    const articles = document.getElementById('articles');
+    if (articles) articles.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 });
 
