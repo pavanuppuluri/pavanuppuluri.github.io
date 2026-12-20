@@ -429,7 +429,8 @@ margin:0;
   line-height: 1.35;
   font-weight: 700;
 }
-.insight-column h3 i { color: #2563eb; font-size: 16px; flex: none; }
+/* Keep the three ticker headings text-only; no decorative icons. */
+.insight-column h3 > i { display: none !important; }
 .insight-column h3 .insight-view-all {
   margin-left: auto;
   display: inline-flex;
