@@ -1531,14 +1531,6 @@ document.querySelectorAll('.collapsible').forEach(button => {
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
 
-        const sourceImage = link.querySelector('img');
-        if (sourceImage) {
-          const image = document.createElement('img');
-          image.src = sourceImage.getAttribute('src');
-          image.alt = '';
-          card.appendChild(image);
-        }
-
         const title = document.createElement('span');
         title.className = 'insight-card-title';
         title.textContent = getTitle(link);
