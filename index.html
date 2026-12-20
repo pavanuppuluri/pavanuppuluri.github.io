@@ -1409,7 +1409,7 @@ document.querySelectorAll('.collapsible').forEach(button => {
   const whatsNewTrack = document.getElementById('whatsNewTrack');
   const articlesSection = document.getElementById('articles');
   if (whatsNewTrack && articlesSection) {
-    const articleLinks = Array.from(articlesSection.querySelectorAll('.collapsible-content a'))
+    const articleLinks = Array.from(articlesSection.querySelectorAll('.article-tab-panel a'))
       .filter((link, index, all) => all.findIndex(item => item.href === link.href) === index);
     const makeGroup = (label) => {
       const group = document.createElement('div');
