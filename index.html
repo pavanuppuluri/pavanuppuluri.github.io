@@ -508,6 +508,63 @@ margin:0;
   .insight-track { animation: none; }
 }
 
+/* PROFESSIONAL EXPERIENCE — vertical career timeline */
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 24px 0 0 10px;
+  padding: 0 0 0 30px;
+}
+.experience-timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(to bottom, #2563eb, #cbd5e1);
+}
+.experience-timeline .timeline-item {
+  position: relative;
+  min-width: 0;
+}
+.experience-timeline .timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 24px;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #2563eb;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 4px #eff6ff;
+  z-index: 1;
+}
+.experience-timeline .timeline-item:first-child::before {
+  background: #2563eb;
+}
+.experience-timeline .timeline-item .card {
+  margin: 0;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.experience-timeline .timeline-item .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15,23,42,.12);
+}
+@media (max-width: 600px) {
+  .experience-timeline { margin-left: 2px; padding-left: 24px; }
+  .experience-timeline .timeline-item::before { left: -23px; }
+  .experience-timeline::before { left: 6px; }
+  .experience-timeline .timeline-item > .card > div:first-child {
+    align-items: flex-start !important;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
 /* ABOUT ME STYLES */
 
 .about-executive{
@@ -1023,9 +1080,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 
 <section id="experience" class="section">
 <h2><i class="fa-solid fa-briefcase"></i> Professional Experience</h2>
-<div class="card-grid" style="grid-template-columns:1fr; gap:20px;">
+<div class="experience-timeline">
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Senior Engineering Manager — <span style="color:#1f4e79;">CBRE</span></h3>
 <span style="font-weight:600; color:#555;">Jun 2025 – Present</span>
@@ -1035,9 +1092,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <li>Driving platform modernization, architecture improvements, and engineering productivity initiatives.</li>
 <li>Overseeing delivery of enterprise applications supporting large-scale business operations.</li>
 </ul>
-</div>
+</div></div>
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Engineering Manager — <span style="color:#1f4e79;">ServiceNow</span></h3>
 <span style="font-weight:600; color:#555;">Jan 2022 – Jun 2025</span>
@@ -1047,9 +1104,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <li>Partnered with product and architecture leadership to shape the ServiceNow CRM platform roadmap.</li>
 <li>Enabled enterprise adoption by major global customers including <strong>BT, SoftBank, and AT&T</strong>.</li>
 </ul>
-</div>
+</div></div>
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Staff Software Engineer — <span style="color:#1f4e79;">GAP Inc</span></h3>
 <span style="font-weight:600; color:#555;">Jan 2021 – Jan 2022</span>
@@ -1059,9 +1116,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <li>Improved supply-chain transparency and operational efficiency across fulfillment operations.</li>
 <li>Designed distributed backend services and APIs supporting enterprise retail workflows.</li>
 </ul>
-</div>
+</div></div>
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Associate Vice President — <span style="color:#1f4e79;">JPMorgan Chase</span></h3>
 <span style="font-weight:600; color:#555;">Aug 2017 – Jan 2021</span>
@@ -1071,9 +1128,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <li>Significantly reduced SLA breaches, avoiding <strong>thousands of dollars in regulatory fines</strong>.</li>
 <li>Enabled onboarding of new enterprise customers and improved platform reliability.</li>
 </ul>
-</div>
+</div></div>
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Project Lead — <span style="color:#1f4e79;">Mphasis</span></h3>
 <span style="font-weight:600; color:#555;">Aug 2016 – Apr 2017</span>
@@ -1082,9 +1139,9 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 <li>Led development teams delivering enterprise banking and financial technology solutions.</li>
 <li>Coordinated cross-functional delivery across engineering, QA, and product teams.</li>
 </ul>
-</div>
+</div></div>
 
-<div class="card">
+<div class="timeline-item"><div class="card">
 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
 <h3 style="margin:0;">Principal Application Engineer — <span style="color:#1f4e79;">Oracle</span></h3>
 <span style="font-weight:600; color:#555;">Dec 2006 – Aug 2016</span>
@@ -1095,6 +1152,7 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 </ul>
 </div>
 
+</div>
 </div>
 </section>
 
