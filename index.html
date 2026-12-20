@@ -1540,7 +1540,22 @@ document.querySelectorAll('.collapsible').forEach(button => {
       return list;
     };
 
-    track.append(makeList('Article titles'), makeList('Article titles repeated for continuous scrolling'));
+    const firstList = makeList('Article titles');
+    const repeatedList = makeList('Article titles repeated for continuous scrolling');
+    track.append(firstList, repeatedList);
+    
+    // Keep a consistent pixel-per-second speed across all three feeds.
+    // The original System Design feed's 34s timing is the speed baseline.
+    const systemTrack = document.getElementById('insightSystemTrack');
+    const systemList = systemTrack?.firstElementChild;
+    if (systemList) {
+      const baselineSeconds = 34;
+      const baselineHeight = systemList.getBoundingClientRect().height;
+      const thisHeight = firstList.getBoundingClientRect().height;
+      if (baselineHeight > 0 && thisHeight > 0) {
+        track.style.animationDuration = `${baselineSeconds * thisHeight / baselineHeight}s`;
+      }
+    }
   });
 })();
 </script>
