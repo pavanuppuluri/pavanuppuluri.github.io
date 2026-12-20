@@ -302,6 +302,39 @@ font-size:14px;
 color:#374151;
 }
 
+/* Featured Articles tabs */
+.article-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.article-tab {
+  appearance: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #64748b;
+  padding: 11px 16px;
+  margin-bottom: -1px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+.article-tab i { margin-right: 8px; }
+.article-tab:hover { color: #1e40af; background: #f8fafc; }
+.article-tab.active { color: #1e40af; border-bottom-color: #2563eb; }
+.article-tab:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+.article-tab-panel { display: none; }
+.article-tab-panel.active { display: block; }
+@media (max-width: 600px) {
+  .article-tabs { gap: 2px; }
+  .article-tab { flex: 1 1 100%; text-align: left; }
+}
+
 /* TIMELINE */
 
 .timeline{
@@ -1086,13 +1119,14 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
   </div>
 </section>
 <section id="articles" class="section">
-  <h2 id="articles-system-design"><i class="fa-solid fa-book-open"></i> Featured Articles</h2>
+  <h2><i class="fa-solid fa-book-open"></i> Featured Articles</h2>
 
-  <button class="collapsible">
-  <span><i class="fa-solid fa-gears" style="margin-right:10px; color:#1e40af;"></i> System Design & Architecture</span>
-  <span class="arrow"><i class="fa-solid fa-chevron-down"></i></span>
-</button>
-<div class="collapsible-content">
+  <div class="article-tabs" role="tablist" aria-label="Featured article categories">
+    <button class="article-tab active" id="tab-system-design" role="tab" aria-selected="true" aria-controls="articles-system-design" data-tab="articles-system-design"><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</button>
+    <button class="article-tab" id="tab-leadership" role="tab" aria-selected="false" aria-controls="articles-leadership" data-tab="articles-leadership"><i class="fa-solid fa-users-gear"></i> Leadership</button>
+  </div>
+
+  <div id="articles-system-design" class="article-tab-panel active" role="tabpanel" aria-labelledby="tab-system-design">
   <a href="https://www.linkedin.com/posts/activity-7336785588009734144-VzDH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFk2-_QBAbcGmqoTSyPXyBnf9KxcVYMQ4Z0" target="_blank" style="display:flex; align-items:center; justify-content:space-between;">
     <div style="display:flex; align-items:center; gap:12px;">
       <img src="tn/systemdesign.jpeg" alt="Post Thumbnail" style="width:36px; height:36px; border-radius:6px;">
@@ -1207,12 +1241,7 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
   
 </div>
 
-  <h2 id="articles-leadership" style="display:none;">Leadership</h2> 
-  <button class="collapsible">
-  <span><i class="fa-solid fa-users-gear" style="margin-right:10px; color:#1e40af;"></i> Leadership</span>
-  <span class="arrow"><i class="fa-solid fa-chevron-down"></i></span>
-</button>
-<div class="collapsible-content">
+  <div id="articles-leadership" class="article-tab-panel" role="tabpanel" aria-labelledby="tab-leadership">
   <a href="https://www.linkedin.com/posts/activity-7395672545275977728-U7qO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFk2-_QBAbcGmqoTSyPXyBnf9KxcVYMQ4Z0" target="_blank" style="display:flex; align-items:center; justify-content:space-between;">
     <div style="display:flex; align-items:center; gap:12px;">
       <img src="tn/powerofconsistency.jpeg" alt="Post Thumbnail" style="width:36px; height:36px; border-radius:6px;">
@@ -1293,6 +1322,20 @@ Expertise spans cloud architecture, microservices platforms, large-scale distrib
 </div>
 
 <script>
+document.querySelectorAll('.article-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    const targetId = tab.dataset.tab;
+    document.querySelectorAll('.article-tab').forEach(item => {
+      const selected = item === tab;
+      item.classList.toggle('active', selected);
+      item.setAttribute('aria-selected', selected ? 'true' : 'false');
+    });
+    document.querySelectorAll('.article-tab-panel').forEach(panel => {
+      panel.classList.toggle('active', panel.id === targetId);
+    });
+  });
+});
+
 document.querySelectorAll('.collapsible').forEach(button => {
 
   const content = button.nextElementSibling;
