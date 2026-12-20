@@ -395,65 +395,103 @@ margin-bottom:35px;
 margin:0;
 }
 
-/* What's New — isolated horizontal ticker styles */
+/* Engineering Insights — three independent vertical article tickers */
 .whats-new-subheading {
-  margin: -8px 0 18px;
+  margin: -8px 0 20px;
   color: #64748b;
   font-size: 14px;
   line-height: 1.6;
 }
 .content { min-width: 0; }
 .whats-new-section { min-width: 0; max-width: 100%; overflow: hidden; }
-.whats-new-viewport {
-  display: block;
+.insights-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
   width: 100%;
-  max-width: 100%;
+}
+.insight-column {
   min-width: 0;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(15,23,42,.06);
+}
+.insight-column h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  margin: 0 0 12px;
+  color: #1e293b;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+.insight-column h3 i { color: #2563eb; font-size: 16px; flex: none; }
+.insight-viewport {
+  height: 232px;
   overflow: hidden;
   position: relative;
-  padding: 4px 0 12px;
   contain: layout paint;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
 }
-.whats-new-track {
-  display: flex;
-  width: max-content;
-  max-width: none;
-  gap: 0;
-  will-change: transform;
-  animation: whatsNewRoll 65s linear infinite;
-}
-.whats-new-group { display: flex; flex: none; gap: 16px; padding-right: 16px; }
-.whats-new-card {
+.insight-track {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  flex: 0 0 280px;
-  width: 280px;
-  min-width: 280px;
-  min-height: 104px;
+  gap: 8px;
+  width: 100%;
+  animation: insightVerticalRoll 34s linear infinite;
+  will-change: transform;
+}
+.insight-column:hover .insight-track { animation-play-state: paused; }
+.insight-card {
   box-sizing: border-box;
-  padding: 17px 18px;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  background: #fff;
-  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 72px;
+  min-height: 72px;
+  padding: 9px 10px;
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #334155;
   text-decoration: none;
-  box-shadow: 0 5px 18px rgba(15,23,42,.06);
-  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
 }
-.whats-new-card:hover { border-color: #93c5fd; box-shadow: 0 10px 24px rgba(37,99,235,.12); transform: translateY(-2px); }
-.whats-new-card-title { font-size: 14px; line-height: 1.45; font-weight: 600; }
-.whats-new-card-meta { margin-top: 12px; color: #2563eb; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-/* Pause only while the pointer is over the ticker.
-   Keyboard focus or clicking an article must not stop the marquee. */
-.whats-new-viewport:hover .whats-new-track { animation-play-state: paused; }
-@keyframes whatsNewRoll { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.insight-card:hover {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+  transform: translateX(2px);
+}
+.insight-card img {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.insight-card-title {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+@keyframes insightVerticalRoll {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
 @media (max-width: 900px) {
-  .whats-new-card { flex-basis: 245px; width: 245px; min-width: 245px; }
+  .insights-columns { grid-template-columns: 1fr; }
+  .insight-viewport { height: 232px; }
 }
-@media (prefers-reduced-motion: reduce) { .whats-new-track { animation: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .insight-track { animation: none; }
+}
 
 /* ABOUT ME STYLES */
 
@@ -739,8 +777,19 @@ grid-template-columns:1fr;
 <section id="whats-new" class="section whats-new-section">
   <h2><i class="fa-solid fa-lightbulb"></i> Engineering Insights</h2>
   <p class="whats-new-subheading">My thoughts on System Design, Software Architecture, Engineering Leadership and AI.</p>
-  <div class="whats-new-viewport" aria-label="Latest articles scrolling from left to right">
-    <div id="whatsNewTrack" class="whats-new-track"></div>
+  <div class="insights-columns">
+    <section class="insight-column" aria-label="System Design and Architecture articles">
+      <h3><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</h3>
+      <div class="insight-viewport"><div id="insightSystemTrack" class="insight-track"></div></div>
+    </section>
+    <section class="insight-column" aria-label="Leadership articles">
+      <h3><i class="fa-solid fa-users-gear"></i> Leadership</h3>
+      <div class="insight-viewport"><div id="insightLeadershipTrack" class="insight-track"></div></div>
+    </section>
+    <section class="insight-column" aria-label="AI articles">
+      <h3><i class="fa-solid fa-brain"></i> AI</h3>
+      <div class="insight-viewport"><div id="insightAiTrack" class="insight-track"></div></div>
+    </section>
   </div>
 </section>
 
@@ -1406,36 +1455,71 @@ document.querySelectorAll('.collapsible').forEach(button => {
 
 <script>
 (function () {
-  const whatsNewTrack = document.getElementById('whatsNewTrack');
   const articlesSection = document.getElementById('articles');
-  if (whatsNewTrack && articlesSection) {
-    const articleLinks = Array.from(articlesSection.querySelectorAll('.article-tab-panel a'))
-      .filter((link, index, all) => all.findIndex(item => item.href === link.href) === index);
-    const makeGroup = (label) => {
-      const group = document.createElement('div');
-      group.className = 'whats-new-group';
-      group.setAttribute('aria-label', label);
-      articleLinks.forEach(link => {
+  if (!articlesSection) return;
+
+  const getTitle = (link) =>
+    link.querySelector('span')?.textContent.trim() || link.textContent.trim();
+
+  const allLinks = Array.from(articlesSection.querySelectorAll('.article-tab-panel a'))
+    .filter((link, index, all) => all.findIndex(item => item.href === link.href) === index);
+
+  const systemLinks = Array.from(articlesSection.querySelectorAll('#articles-system-design a'));
+  const leadershipLinks = Array.from(articlesSection.querySelectorAll('#articles-leadership a'));
+
+  const aiPattern = /\bAI\b|prompt|confusion matrix/i;
+  const aiLinks = allLinks.filter(link => aiPattern.test(getTitle(link)));
+  const aiHrefs = new Set(aiLinks.map(link => link.href));
+
+  const categories = [
+    {
+      id: 'insightSystemTrack',
+      links: systemLinks.filter(link => !aiHrefs.has(link.href))
+    },
+    {
+      id: 'insightLeadershipTrack',
+      links: leadershipLinks.filter(link => !aiHrefs.has(link.href))
+    },
+    {
+      id: 'insightAiTrack',
+      links: aiLinks
+    }
+  ];
+
+  categories.forEach(category => {
+    const track = document.getElementById(category.id);
+    if (!track || !category.links.length) return;
+
+    const makeList = (label) => {
+      const list = document.createElement('div');
+      list.className = 'insight-list';
+      list.setAttribute('aria-label', label);
+      category.links.forEach(link => {
         const card = document.createElement('a');
-        card.className = 'whats-new-card';
+        card.className = 'insight-card';
         card.href = link.href;
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
+
+        const sourceImage = link.querySelector('img');
+        if (sourceImage) {
+          const image = document.createElement('img');
+          image.src = sourceImage.getAttribute('src');
+          image.alt = '';
+          card.appendChild(image);
+        }
+
         const title = document.createElement('span');
-        title.className = 'whats-new-card-title';
-        title.textContent = link.querySelector('span')?.textContent.trim() || link.textContent.trim();
-        const meta = document.createElement('span');
-        meta.className = 'whats-new-card-meta';
-        meta.textContent = 'Read article  →';
-        card.append(title, meta);
-        group.appendChild(card);
+        title.className = 'insight-card-title';
+        title.textContent = getTitle(link);
+        card.appendChild(title);
+        list.appendChild(card);
       });
-      return group;
+      return list;
     };
-    whatsNewTrack.append(makeGroup('Latest articles'), makeGroup('Latest articles, repeated for seamless scrolling'));
-  }
 
-
+    track.append(makeList('Article titles'), makeList('Article titles repeated for continuous scrolling'));
+  });
 })();
 </script>
 
