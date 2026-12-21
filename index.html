@@ -897,6 +897,28 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 .sidebar .contact-card:hover{background:rgba(255,255,255,.07);color:#fff}
 @media(max-width:900px){.sidebar .header-info{flex:initial}.sidebar h1{font-size:15px}.sidebar p.role{font-size:8px}}
 
+
+/* FULL VISUAL REVAMP — Warm Journal; content and article ticker behaviour retained */
+
+:root{--paper:#f7f2eb;--surface:#fffdf9;--ink:#302b27;--muted:#766e65;--line:#e8ddd0;--accent:#a45b3d;--navy:#392d29}
+body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.72}
+.sidebar{width:286px;background:#392d29!important;padding:42px 23px;box-shadow:none}
+.sidebar h1,.hero-section h1,.section h2,.card h3,.competency h3,.case-study h3,.technology-line h3,.credential-copy h3,.impact-item h3{font-family:'Manrope',sans-serif}
+.sidebar p.role{color:#e1ae8e!important}.sidebar p.role span{color:#f0e7de!important}.sidebar .nav-label{color:#c7a995}.sidebar .nav-item{border-radius:2px;color:#f0e7de}.sidebar .nav-item:hover{background:#4a3932}.sidebar .nav-item[aria-current=location]{background:#574239}.sidebar .nav-item[aria-current=location]::before{background:#e1ae8e}.sidebar .contact-card{border-radius:2px;border-color:#665047}
+.content{max-width:1480px;padding:0 clamp(28px,5vw,88px) 90px}
+.hero-section{padding:76px 0 64px;border-bottom:1px solid #dfd0c0}.hero-kicker,.section-eyebrow{color:#a45b3d}.hero-section h1{color:#392d29;letter-spacing:-3px}.hero-section h1 em{color:#a45b3d}.hero-intro{color:#6d6259}.hero-primary{background:#a45b3d;border-radius:2px}.hero-secondary{color:#75452f}.hero-proof{border-color:#dfd0c0}.hero-proof strong{color:#75452f}
+.section{margin-bottom:88px}.section h2{color:#392d29}
+.insight-column{background:#fffdf9;border:1px solid #e8ddd0;border-radius:3px;box-shadow:0 6px 18px rgba(57,45,41,.04)}.insight-column h3{color:#49372f}.insight-column h3 .insight-view-all{color:#a45b3d}.insight-card{background:#faf5ee;border:1px solid #eee4d8;border-radius:2px}.insight-card:hover{background:#f2e8dc;border-color:#d8bba5;color:#75452f}
+.about-executive{background:#fffdf9;border:1px solid #e8ddd0;border-left:3px solid #a45b3d;border-radius:2px;box-shadow:none;color:#5d5148}
+.metric-card,.card,.competency,.cert-card{background:#fffdf9;border:1px solid #e8ddd0;border-radius:3px;box-shadow:0 5px 16px rgba(57,45,41,.035)}
+.metric-card h3,.card h3,.competency h3,.cert-card h3{color:#8d4e34}.card:hover,.competency:hover,.cert-card:hover{border-color:#d8bba5;box-shadow:0 10px 22px rgba(57,45,41,.08)}
+.case-study{background:#fffdf9;border:1px solid #e8ddd0;border-radius:3px}.case-study-featured{background:#392d29;border-color:#392d29}.case-study-featured .case-number{color:#e1ae8e}.case-study-featured .case-outcome strong{color:#e1ae8e}
+.experience-timeline::before{background:linear-gradient(#a45b3d,#e8ddd0)}.experience-timeline .timeline-item::before{border-color:#a45b3d;box-shadow:0 0 0 4px #f4eae0}.experience-timeline .timeline-item:first-child::before{background:#a45b3d}
+.article-tabs{border-color:#e8ddd0}.article-tab.active{color:#a45b3d;border-color:#a45b3d}.article-tab:hover{color:#75452f;background:#f8f0e8}.article-tab-panel{border:1px solid #e8ddd0;border-radius:3px;background:#fffdf9}.article-tab-panel a:hover{background:#f8f0e8;color:#75452f}
+.technology-register,.credential-list,.impact-list,.technology-line,.credential-entry,.impact-item{border-color:#e8ddd0}
+@media(max-width:900px){.sidebar{width:100%;padding:22px 24px}.hero-section{padding:36px 0 46px}.section{margin-bottom:66px}}
+
+
 </style>
 </head>
 
