@@ -850,6 +850,28 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 /* Keep quantified proof points together in Selected Work. */
 .case-proof-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;margin:28px 0 34px;padding-top:20px}
 @media(max-width:900px){.case-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* SIDEBAR NAV — editorial hierarchy and quieter density */
+.sidebar .nav{display:flex;flex-direction:column;gap:3px}
+.sidebar .nav-label{display:block;margin:10px 0 7px 12px;color:#91a4b8;font-size:9px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}
+.sidebar .nav-item{position:relative;min-height:38px;box-sizing:border-box;padding:9px 12px;margin:1px 0;border-radius:3px;color:#d7e0e8;font-size:12px;font-weight:500;letter-spacing:.12px;transition:background .18s ease,color .18s ease}
+.sidebar .nav-item i{display:inline-flex;align-items:center;justify-content:center;width:18px;margin-right:11px;color:#8fa3b7;font-size:12px;transition:color .18s ease}
+.sidebar .nav-item:hover,.sidebar .nav-item:focus-visible{background:rgba(255,255,255,.075);color:#fff;outline:none}
+.sidebar .nav-item:hover i,.sidebar .nav-item:focus-visible i{color:#e2a184}
+.sidebar .nav-item[aria-current="location"]{background:rgba(255,255,255,.1);color:#fff}
+.sidebar .nav-item[aria-current="location"]::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:#e2a184}
+.sidebar .nav-group{margin-top:15px;padding-top:8px;border-top:1px solid rgba(255,255,255,.12)}
+.sidebar .nav-group .nav-label{margin-top:5px}
+.sidebar .sidebar-articles .nav-item:not(:first-of-type){min-height:31px;padding:6px 10px 6px 39px;color:#aebdca;font-size:11px}
+.sidebar .sidebar-articles .nav-item:not(:first-of-type) i{display:none}
+.sidebar .sidebar-articles .nav-item:not(:first-of-type)::before{content:"";position:absolute;left:22px;top:50%;width:5px;height:1px;background:#71869a}
+.sidebar .sidebar-articles .nav-item:not(:first-of-type):hover{color:#fff;background:rgba(255,255,255,.055)}
+.sidebar .contact-info{margin-top:auto;padding-top:22px;gap:5px}
+.sidebar .contact-card{padding:7px 9px;border-radius:3px;background:transparent;color:#9fb0bf;font-size:10px}
+.sidebar .contact-card i{width:15px;color:#8298ad;font-size:11px}
+.sidebar .contact-card:hover{background:rgba(255,255,255,.06);color:#fff}
+@media(max-width:900px){.sidebar .nav-label{display:none}.sidebar .nav{gap:2px}.sidebar .nav-item{font-size:11px;padding:8px}.sidebar .nav-group{display:none}}
+
 </style>
 </head>
 
@@ -866,17 +888,19 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
       </div>
     </div>
 
-    <nav class="nav">
-      <a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> Leadership</a><a href="#case-studies" class="nav-item"><i class="fa-solid fa-compass"></i> Selected Work</a>
+    <nav class="nav" aria-label="Main navigation">
+      <span class="nav-label">Portfolio</span>
+      <a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> Leadership</a>
+      <a href="#case-studies" class="nav-item"><i class="fa-solid fa-compass"></i> Selected Work</a>
       <a href="#skills" class="nav-item"><i class="fa-solid fa-layer-group"></i> Competencies</a>
       <a href="#experience" class="nav-item"><i class="fa-solid fa-briefcase"></i> Experience</a>
       <a href="#certifications" class="nav-item"><i class="fa-solid fa-award"></i> Certifications</a>
-      
       <div class="nav-group sidebar-articles">
-        <a href="#articles" class="nav-item" style="font-weight: 600;"><i class="fa-solid fa-book-open"></i> Articles</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-system-design"><i class="fa-solid fa-gears"></i> System Design &amp; Architecture</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-leadership"><i class="fa-solid fa-users-gear"></i> Leadership</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-ai"><i class="fa-solid fa-brain"></i> AI</a>
+        <span class="nav-label">Thought leadership</span>
+        <a href="#articles" class="nav-item"><i class="fa-solid fa-book-open"></i> Articles &amp; Perspectives</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-system-design">System Design &amp; Architecture</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-leadership">Leadership</a>
+        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-ai">AI</a>
       </div>
     </nav>
 
