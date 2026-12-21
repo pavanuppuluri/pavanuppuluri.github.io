@@ -943,6 +943,39 @@ body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
     display:flex; width:100%; box-sizing:border-box; white-space:normal; font-size:11px;
   }
 }
+
+/* FINAL POLISH: clean sidebar and uncluttered floating insight titles */
+@media (max-width: 900px) {
+  .sidebar .sidebar-articles .nav-item:not(:first-of-type)::before { content:none !important; display:none !important; }
+}
+.insight-column { padding:20px 22px 18px; }
+.insight-viewport { padding:4px 8px 4px 12px; box-sizing:border-box; }
+.insight-track { gap:5px; }
+.insight-card {
+  flex:0 0 auto !important;
+  min-height:0 !important;
+  padding:11px 4px !important;
+  border:0 !important;
+  border-radius:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  gap:0 !important;
+  color:var(--ink) !important;
+}
+.insight-card:hover {
+  background:transparent !important;
+  border:0 !important;
+  color:var(--accent) !important;
+  transform:translateX(3px);
+}
+.insight-card-title {
+  display:block;
+  padding-left:2px;
+  font-size:12px;
+  line-height:1.5;
+  font-weight:600;
+}
+.insight-card img { display:none !important; }
 </style>
 </head>
 
