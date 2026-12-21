@@ -843,6 +843,8 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 @media(max-width:600px){.content{padding-left:20px;padding-right:20px}.hero-section h1{font-size:42px}.hero-intro{font-size:14px}.hero-proof{gap:18px}.section h2{font-size:28px}.card-grid,.competency-grid{grid-template-columns:1fr!important}.article-tab{flex:1 1 auto!important;text-align:center}.article-tab-panel{grid-template-columns:1fr}.about-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-actions{gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.insight-track{animation:none}.card,.competency,.cert-card{transition:none}}
 
+.technology-register{border-top:1px solid var(--line);margin-top:28px}.technology-line{display:grid;grid-template-columns:34px minmax(190px,.72fr) minmax(0,1.5fr);gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}.tech-count,.impact-number{font:700 11px 'Manrope',sans-serif;letter-spacing:1px;color:var(--accent)}.technology-line h3{margin:0;font:700 14px 'Manrope',sans-serif;color:var(--ink)}.technology-line p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.credential-list{margin-top:28px;border-top:1px solid var(--line)}.credential-entry{display:grid;grid-template-columns:66px minmax(0,1fr) auto;gap:20px;align-items:center;min-height:82px;padding:13px 4px;border-bottom:1px solid var(--line)}.vendor-mark{width:54px;height:42px;object-fit:contain;display:block}.vendor-symbol{display:flex;align-items:center;justify-content:center;font-size:30px}.oracle-mark{color:#c74634}.k8s-mark{color:#326ce5}.spring-mark{color:#6db33f}.credential-copy h3{margin:0 0 4px;font:700 14px 'Manrope',sans-serif;color:var(--ink)}.credential-copy span{font-size:11px;color:var(--muted)}.credential-entry>a{font-size:11px;font-weight:700;color:var(--accent);text-decoration:none;white-space:nowrap}.credential-entry>a:hover{text-decoration:underline}.impact-list{margin-top:28px;border-top:1px solid var(--line)}.impact-item{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;padding:19px 0;border-bottom:1px solid var(--line)}.impact-item h3{margin:0 0 5px;font:700 15px 'Manrope',sans-serif;color:var(--ink)}.impact-item p{margin:0;max-width:900px;color:var(--muted);font-size:13px;line-height:1.7}.impact-item strong{color:var(--ink)}@media(max-width:650px){.technology-line{grid-template-columns:28px 1fr;gap:8px}.technology-line p{grid-column:2}.credential-entry{grid-template-columns:48px 1fr;gap:12px}.vendor-mark{width:42px}.credential-entry>a{grid-column:2}.impact-item{grid-template-columns:30px 1fr;gap:10px}}
+:root{--paper:#fff;--surface:#fff;--ink:#172b4d;--muted:#61718a;--line:#dce3ec;--accent:#2457a7;--navy:#172b4d;--sidebar-bg:#172b4d}body{background:#fff;color:var(--ink)}.sidebar{width:270px;padding:38px 22px;background:#172b4d}.content{max-width:1500px;padding:0 clamp(30px,5vw,82px) 90px}.hero-section{padding:82px 0 68px;border-bottom:2px solid #172b4d}.hero-section h1{font-size:clamp(46px,6vw,78px);letter-spacing:-3.8px;max-width:930px}.hero-section h1 em{color:#2457a7}.hero-kicker,.section-eyebrow{color:#2457a7}.hero-proof{max-width:100%;grid-template-columns:repeat(4,1fr);border-top:1px solid #172b4d}.hero-proof strong{color:#2457a7}.hero-primary{background:#2457a7;border-radius:0}.insight-column{border:0;border-top:2px solid #172b4d;border-radius:0;background:#fff;padding:18px 0;box-shadow:none}.insight-card{border:0;border-bottom:1px solid var(--line);border-radius:0;background:#fff;padding-left:0}.about-executive{background:#f2f5f9;border-left:4px solid #2457a7;border-radius:0;box-shadow:none}.metric-card{border:0;border-top:2px solid #2457a7;border-radius:0;box-shadow:none;background:#f7f9fc}.case-study{border:1px solid #dce3ec;border-radius:0;box-shadow:none}.case-study-featured{background:#172b4d;border-color:#172b4d}.card,.competency{border:1px solid #dce3ec;border-radius:0;box-shadow:none}.experience-timeline .timeline-item .card{border-radius:0;box-shadow:none}.article-tab-panel{border:1px solid #dce3ec;border-radius:0;box-shadow:none}.article-tab.active{color:#2457a7;border-color:#2457a7}
 </style>
 </head>
 
@@ -960,72 +962,12 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 
 </section>
 
-<section id="achievements" class="section">
-<div class="section-eyebrow">SELECTED OUTCOMES</div><h2>Turning engineering into business impact<span class="heading-period">.</span></h2>
-<div class="card-grid" style="grid-template-columns:repeat(3,1fr);">
-
-<div class="card">
-<h3><i class="fa-solid fa-sack-dollar"></i> Revenue Acceleration</h3>
-<ul>
-<li>Led engineering execution and contributed to shaping the ServiceNow CRM roadmap, delivering Install Base and Lead-to-Cash capabilities.</li>
-<li>Established these as <strong>foundational platform offerings</strong> for enterprise <strong>CRM</strong> operations.</li>
-<li>Drove adoption by <strong>global customers including BT, SoftBank, and AT&T.</strong></li>
-<li>Generated <strong>new revenue streams</strong> while enhancing enterprise customer value.</li>
-</ul>
-</div>
-
-<div class="card">
-<h3><i class="fa-solid fa-chart-line"></i> AI - Productivity Gains</h3>
-<ul>
-<li><strong>Improved engineering productivity by 30%</strong> through AI-driven development practices, automation, and optimized agile workflows.</li>
-<li>Accelerated release cycles while improving code quality and reducing defect rates.</li>
-<li>Drove <strong>AI adoption across the SDLC</strong> using PR Agent, QE Agent, Planner Agent, and Designer Agent.</li>
-<li>Generated over <strong>$50K in hard cost savings</strong> through AI-enabled development efficiencies.</li>
-</ul>
-</div>
-
-<div class="card">
-<h3><i class="fa-solid fa-users"></i> Talent Development</h3>
-<ul>
-<li>Built and led a high-performing engineering team at ServiceNow, fostering a culture of excellence and ownership.</li>
-<li>Implemented structured OKRs and career development programs to strengthen performance and growth.</li>
-<li>Achieved an <strong>80% promotion rate</strong> (8 of 10 engineers) through focused mentorship and leadership development.</li>
-<li>Maintained <strong>100% team retention</strong> while delivering key strategic initiatives supporting company growth.</li>
-</ul>
-</div>
-
-<div class="card">
-<h3><i class="fa-solid fa-diagram-project"></i> Platform Modernization</h3>
-<ul>
-<li>Led modernization of the PUMA platform at JPMorgan Chase, transitioning from a monolithic architecture to microservices.</li>
-<li>Strengthened platform reliability and operational resilience through the new architecture.</li>
-<li>Significantly reduced SLA breaches, <strong>avoiding thousands of dollars in regulatory fines.</strong></li>
-<li>Enabled faster onboarding of new customers, <strong>unlocking additional revenue growth.</strong></li>
-</ul>
-</div>
-
-<div class="card">
-<h3><i class="fa-solid fa-database"></i> Operational Excellence</h3>
-<ul>
-<li>Built and optimized high-performance distributed <strong>platforms processing millions of transactions</strong>, ensuring resilience, reliability, and business continuity.</li>
-<li>Example: <strong>PUMA Platform</strong> in JP Morgan Chase, <strong>Prepack Logistics Solution</strong> in GAP Inc, <strong>CRM</strong> in ServiceNow</li>  
-</ul>
-</div>
-
-
-<div class="card">
-<h3><i class="fa-solid fa-arrows-rotate"></i> Agile Leadership</h3>
-<ul>
-<li>Led <strong>agile transformation</strong> within the engineering team, serving as SCRUM Master.</li>
-<li>Institutionalized sprint planning, retrospectives, and continuous feedback loops.</li>
-<li>Delivered a <strong>broad portfolio of initiatives</strong> through disciplined agile planning and execution.</li>
-<li>Strengthened team collaboration, accountability, and delivery predictability.</li>
-<li>Improved release quality and engineering productivity through continuous improvement.</li>
-</ul>
-</div>
-
-</div>
-</section>
+<section id="achievements" class="section impact-section"><div class="section-eyebrow">SELECTED OUTCOMES</div><h2>Engineering outcomes that matter<span class="heading-period">.</span></h2><div class="impact-list">
+<article class="impact-item"><span class="impact-number">01</span><div><h3>AI-enabled engineering</h3><p>Embedded AI agents across planning, design, code review and quality engineering—contributing to <strong>30%+ productivity gains</strong> and <strong>$50K+ savings</strong>.</p></div></article>
+<article class="impact-item"><span class="impact-number">02</span><div><h3>People and organisation</h3><p>Built and developed engineering teams, with an <strong>80% promotion rate</strong> and <strong>100% retention</strong> in the referenced ServiceNow team.</p></div></article>
+<article class="impact-item"><span class="impact-number">03</span><div><h3>Enterprise platform modernisation</h3><p>Helped modernise JPMorgan Chase’s PUMA platform from monolith to microservices while improving resilience and reducing SLA breaches.</p></div></article>
+<article class="impact-item"><span class="impact-number">04</span><div><h3>Enterprise CRM capabilities</h3><p>Delivered ServiceNow Install Base and Lead-to-Cash capabilities adopted by global customers including <strong>BT, SoftBank and AT&amp;T</strong>.</p></div></article>
+</div></section>
 
 <section id="case-studies" class="section case-studies-section">
 <div class="section-eyebrow">A FEW EXAMPLES</div><h2>Selected work<span class="heading-period">.</span></h2>
@@ -1036,112 +978,15 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 <article class="case-study"><div class="case-number">03 / PEOPLE & ORGANISATION</div><h3>Scaling engineering capability through people</h3><p>Growing teams, creating development opportunities and strengthening ownership through clear expectations, coaching and an engineering learning culture.</p><div class="case-tags"><span>Talent development</span><span>Career growth</span><span>Engineering culture</span></div></article>
 <article class="case-study"><div class="case-number">04 / DATA & AI READINESS</div><h3>Building a trusted foundation for business intelligence and AI</h3><p>Shaping a medallion-based data strategy — from raw inputs to governed, consistent business entities — to improve reporting and create a stronger foundation for future AI use cases.</p><div class="case-tags"><span>Data strategy</span><span>Medallion architecture</span><span>AI readiness</span></div></article>
 </div><p class="case-note">These are selected examples of work delivered with cross-functional teams and partners. Outcomes reflect team contributions and the scope of my leadership.</p>
-</section><section id="skills" class="section">
-<div class="section-eyebrow">WHERE I ADD VALUE</div><h2>Leadership and technical focus<span class="heading-period">.</span></h2>
-<div class="competency-grid">
-
-<div class="competency">
-<h3><i class="fa-solid fa-people-group"></i> Engineering Leadership</h3>
-<ul>
-<li>Engineering Strategy</li>
-<li>Team Building</li>
-<li>People Management</li>
-<li>Agile & Scrum</li>
-<li>Technical Mentorship</li>
-<li>Engineering Productivity</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-server"></i> Backend Engineering</h3>
-<ul>
-<li>Java</li>
-<li>Spring Boot</li>
-<li>Node.js</li>
-<li>Python</li>
-<li>Golang</li>
-<li>REST API Development</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-sitemap"></i> System Design-Architecture</h3>
-<ul>
-<li>Enterprise Architecture</li>
-<li>Microservices Architecture</li>
-<li>API Design</li>
-<li>Cloud Architecture</li>
-<li>Scalable Platform Design</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-network-wired"></i> Distributed Systems</h3>
-<ul>
-<li>Event Driven Architecture</li>
-<li>Apache Kafka</li>
-<li>RabbitMQ</li>
-<li>Container Platforms</li>
-<li>Kubernetes</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-display"></i> Frontend Technologies</h3>
-<ul>
-<li>React</li>
-<li>Angular</li>
-<li>JavaScript</li>
-<li>HTML5</li>
-<li>CSS3</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-database"></i> Cache & Databases</h3>
-<ul>
-<li>MongoDB</li>
-<li>MySQL</li>
-<li>Oracle Database</li>
-<li>PL/SQL</li>
-<li>Data Modeling</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-chart-line"></i> Observability</h3>
-<ul>
-<li>Prometheus</li>
-<li>Grafana</li>
-<li>Splunk</li>
-<li>New Relic</li>
-<li>Monitoring & Alerting</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-brain"></i> Artificial Intelligence</h3>
-<ul>
-<li>Generative AI</li>
-<li>Agentic AI</li>
-<li>AI Assisted Development</li>
-<li>AI Engineering Workflows</li>
-</ul>
-</div>
-
-<div class="competency">
-<h3><i class="fa-solid fa-gears"></i> CI/CD & DevOps</h3>
-<ul>
-<li>CI/CD Pipelines</li>
-<li>Jenkins</li>
-<li>Docker</li>
-<li>Kubernetes</li>
-<li>Automation Engineering</li>
-</ul>
-</div>
-
-</div>
-</section>
+</section><section id="skills" class="section"><div class="section-eyebrow">WHERE I ADD VALUE</div><h2>Technology and engineering toolkit<span class="heading-period">.</span></h2><p class="section-lede">A practical mix of leadership disciplines, architecture patterns and hands-on engineering technologies.</p><div class="technology-register"><div class="technology-line"><span class="tech-count">01</span><h3>Engineering Leadership</h3><p>Engineering Strategy · Team Building · People Management · Agile & Scrum · Technical Mentorship · Engineering Productivity</p></div>
+<div class="technology-line"><span class="tech-count">02</span><h3>Backend Engineering</h3><p>Java · Spring Boot · Node.js · Python · Golang · REST API Development</p></div>
+<div class="technology-line"><span class="tech-count">03</span><h3>System Design-Architecture</h3><p>Enterprise Architecture · Microservices Architecture · API Design · Cloud Architecture · Scalable Platform Design</p></div>
+<div class="technology-line"><span class="tech-count">04</span><h3>Distributed Systems</h3><p>Event Driven Architecture · Apache Kafka · RabbitMQ · Container Platforms · Kubernetes</p></div>
+<div class="technology-line"><span class="tech-count">05</span><h3>Frontend Technologies</h3><p>React · Angular · JavaScript · HTML5 · CSS3</p></div>
+<div class="technology-line"><span class="tech-count">06</span><h3>Cache & Databases</h3><p>MongoDB · MySQL · Oracle Database · PL/SQL · Data Modeling</p></div>
+<div class="technology-line"><span class="tech-count">07</span><h3>Observability</h3><p>Prometheus · Grafana · Splunk · New Relic · Monitoring & Alerting</p></div>
+<div class="technology-line"><span class="tech-count">08</span><h3>Artificial Intelligence</h3><p>Generative AI · Agentic AI · AI Assisted Development · AI Engineering Workflows</p></div>
+<div class="technology-line"><span class="tech-count">09</span><h3>CI/CD & DevOps</h3><p>CI/CD Pipelines · Jenkins · Docker · Kubernetes · Automation Engineering</p></div></div></section>
 
 <section id="experience" class="section">
 <div class="section-eyebrow">THE JOURNEY</div><h2>Experience<span class="heading-period">.</span></h2>
@@ -1221,137 +1066,17 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 </div>
 </section>
 
-<section id="certifications" class="section">
-  <div class="section-eyebrow">CONTINUOUS LEARNING</div><h2>Selected certifications<span class="heading-period">.</span></h2>
-
-  <div class="certifications-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:20px;">
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="isb.png" alt="ISB Online" style="height:30px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">Leadership with AI</h3>
-      </div>
-      <a href="https://www.credential.net/6e512530-a70d-4c23-824b-9728c532e1e5#acc.qGosTupF" target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-  <div>
-    <i class="fa-brands fa-java" style="font-size:30px; color:#f89820; margin-bottom:6px;"></i>
-    <h3 style="margin:0; font-size:15px;">Oracle Certified Professional : Java 17</h3>
-  </div>
-  <a href="OracleCertifiedJavaProfessional.pdf" download
-     style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-            background:#1e40af; padding:4px 10px; border-radius:16px; 
-            display:flex; align-items:center; justify-content:center;">
-    View credential
-  </a>
-</div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="aws.png" alt="Amazon" style="height:25px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">AWS Certified Solution Architect – Professional</h3>
-      </div>
-      <a href="https://www.credly.com/badges/3629f14d-5574-43e9-838a-9b22766e6e8e" target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <i class="fa-solid fa-dharmachakra" style="font-size:30px; color:#326ce5; margin-bottom:6px;"></i>
-        <h3 style="margin:0; font-size:15px;">Certified Kubernetes Application Developer</h3>
-      </div>
-      <a href="ckad.pdf" 
-        download
-        target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <i class="fa-solid fa-leaf" style="font-size:30px; color:#6db33f; margin-bottom:6px;"></i>
-        <h3 style="margin:0; font-size:15px;">Spring Certified Professional</h3>
-      </div>
-      <a href="https://www.credly.com/badges/e3f123fd-cbeb-46c6-8e72-da42c55918c0" target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="google.png" alt="Google" style="height:30px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">Google Cloud Certified Professional Architect</h3>
-      </div>
-      <a href="https://www.credly.com/badges/fe802dd3-e6fd-41bc-9399-70408921e27b" target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="microsoft.png" alt="Microsoft" style="height:25px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">Microsoft Certified: Azure Fundamentals</h3>
-      </div>
-      <a href="https://learn.microsoft.com/en-us/users/pavankumaruppuluri-9271/credentials/43ce84b87fb74420" target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-    <div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="servicenow.png" alt="ServiceNow" style="height:30px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">ServiceNow Certified System Administrator</h3>
-      </div>
-      <a href="ServiceNowCSA.pdf" 
-        download
-        target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-<div class="cert-card" style="background:white; padding:12px; border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.12); text-align:center; height:140px; display:flex; flex-direction:column; justify-content:space-between; align-items:center;">
-      <div>
-        <img src="https://raw.githubusercontent.com/pavanuppuluri/pavanuppuluri.github.io/master/Claude.png" alt="Claude" style="height:30px; margin-bottom:6px;">
-        <h3 style="margin:0; font-size:15px;">Claude Code in Action</h3>
-      </div>
-      <a href="certificate-ery7vcxqp72i-1774076430.pdf" 
-        download
-        target="_blank" 
-         style="font-size:13px; text-decoration:none; color:white; font-weight:500; 
-                background:#1e40af; padding:4px 10px; border-radius:16px; 
-                display:flex; align-items:center; justify-content:center;">
-        View credential
-      </a>
-    </div>
-
-  </div>
-</section>
-<section id="articles" class="section">
+<section id="certifications" class="section"><div class="section-eyebrow">CONTINUOUS LEARNING</div><h2>Certifications and credentials<span class="heading-period">.</span></h2><p class="section-lede">Credentials spanning leadership, cloud architecture, software engineering and modern platforms.</p><div class="credential-list">
+<div class="credential-entry"><img src="isb.png" alt="ISB Online" class="vendor-mark"><div class="credential-copy"><h3>Leadership with AI</h3><span>ISB Online</span></div><a href="https://www.credential.net/6e512530-a70d-4c23-824b-9728c532e1e5#acc.qGosTupF" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><span class="vendor-mark vendor-symbol oracle-mark"><i class="fa-brands fa-java"></i></span><div class="credential-copy"><h3>Oracle Certified Professional — Java 17</h3><span>Oracle</span></div><a href="OracleCertifiedJavaProfessional.pdf" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><img src="aws.png" alt="AWS" class="vendor-mark"><div class="credential-copy"><h3>AWS Certified Solutions Architect — Professional</h3><span>Amazon Web Services</span></div><a href="https://www.credly.com/badges/3629f14d-5574-43e9-838a-9b22766e6e8e" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><span class="vendor-mark vendor-symbol k8s-mark"><i class="fa-solid fa-dharmachakra"></i></span><div class="credential-copy"><h3>Certified Kubernetes Application Developer</h3><span>Cloud Native Computing Foundation</span></div><a href="ckad.pdf" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><span class="vendor-mark vendor-symbol spring-mark"><i class="fa-solid fa-leaf"></i></span><div class="credential-copy"><h3>Spring Certified Professional</h3><span>VMware / Spring</span></div><a href="https://www.credly.com/badges/e3f123fd-cbeb-46c6-8e72-da42c55918c0" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><img src="google.png" alt="Google Cloud" class="vendor-mark"><div class="credential-copy"><h3>Google Cloud Certified Professional Architect</h3><span>Google Cloud</span></div><a href="https://www.credly.com/badges/fe802dd3-e6fd-41bc-9399-70408921e27b" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><img src="microsoft.png" alt="Microsoft" class="vendor-mark"><div class="credential-copy"><h3>Microsoft Certified — Azure Fundamentals</h3><span>Microsoft</span></div><a href="https://learn.microsoft.com/en-us/users/pavankumaruppuluri-9271/credentials/43ce84b87fb74420" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><img src="servicenow.png" alt="ServiceNow" class="vendor-mark"><div class="credential-copy"><h3>ServiceNow Certified System Administrator</h3><span>ServiceNow</span></div><a href="ServiceNowCSA.pdf" target="_blank" rel="noopener">View credential ↗</a></div>
+<div class="credential-entry"><img src="https://raw.githubusercontent.com/pavanuppuluri/pavanuppuluri.github.io/master/Claude.png" alt="Claude" class="vendor-mark"><div class="credential-copy"><h3>Claude Code in Action</h3><span>Anthropic</span></div><a href="certificate-ery7vcxqp72i-1774076430.pdf" target="_blank" rel="noopener">View credential ↗</a></div>
+</div></section><section id="articles" class="section">
   <div class="section-eyebrow">IDEAS INTO PRACTICE</div><h2>Articles and perspectives<span class="heading-period">.</span></h2>
 
   <div class="article-tabs" role="tablist" aria-label="Featured article categories">
