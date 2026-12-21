@@ -922,6 +922,75 @@ body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
 @media(max-width:900px){.sidebar{width:100%;padding:22px 24px}.hero-section{padding:36px 0 46px}.section{margin-bottom:66px}}
 
 
+
+/* MOBILE NAVIGATION FIX — keep every destination and contact reachable */
+@media(max-width:900px){
+  .sidebar{padding:18px 18px 14px;gap:10px;overflow:visible}
+  .sidebar .header{margin-bottom:8px}
+  .sidebar .nav{
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    align-items:center;
+    gap:6px;
+    width:100%;
+    overflow-x:auto;
+    overflow-y:hidden;
+    padding:3px 0 9px;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+  }
+  .sidebar .nav-label{display:none!important}
+  .sidebar .nav-group{display:contents!important;margin:0;padding:0;border:0}
+  .sidebar .nav-item,
+  .sidebar .sidebar-articles .nav-item:not(:first-of-type){
+    display:inline-flex;
+    flex:0 0 auto;
+    align-items:center;
+    min-height:34px;
+    padding:8px 11px;
+    margin:0;
+    border:1px solid rgba(220,235,225,.2);
+    border-radius:7px;
+    white-space:nowrap;
+    font-size:11px;
+    color:#e1ebe5;
+  }
+  .sidebar .nav-item i{display:inline-flex;width:auto;margin-right:6px;font-size:11px}
+  .sidebar .sidebar-articles .nav-item:not(:first-of-type){padding-left:11px}
+  .sidebar .sidebar-articles .nav-item:not(:first-of-type)::before{display:none}
+  .sidebar .contact-info{
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:nowrap!important;
+    gap:7px;
+    margin:0;
+    padding:2px 0 5px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+  }
+  .sidebar .contact-card{
+    display:inline-flex;
+    flex:0 0 auto;
+    min-height:32px;
+    padding:7px 10px;
+    white-space:nowrap;
+    font-size:10px;
+  }
+  .sidebar .contact-card i{width:auto;font-size:11px}
+}
+@media(max-width:600px){
+  .sidebar{padding:15px 14px 11px}
+  .sidebar .header{gap:10px}
+  .sidebar .profile-pic{width:44px;height:44px}
+  .sidebar h1{font-size:14px}
+  .sidebar p.role{font-size:8px}
+  .sidebar .nav{margin:0 -2px}
+  .sidebar .nav-item,.sidebar .sidebar-articles .nav-item:not(:first-of-type){font-size:10px;padding:7px 9px;min-height:31px}
+  .sidebar .contact-card{font-size:9px;padding:6px 9px}
+}
 </style>
 </head>
 
