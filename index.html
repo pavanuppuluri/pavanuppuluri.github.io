@@ -976,6 +976,37 @@ body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
   font-weight:600;
 }
 .insight-card img { display:none !important; }
+
+/* REQUESTED REFINEMENTS — business impact, clean contacts and ticker separators */
+.sidebar .contact-info {
+  border-top:1px solid rgba(225,235,229,.18);
+  padding-top:18px !important;
+  margin-top:22px !important;
+  gap:7px !important;
+}
+.sidebar .contact-card {
+  border:0 !important;
+  background:transparent !important;
+  border-radius:0 !important;
+  padding:6px 4px !important;
+  box-shadow:none !important;
+}
+.sidebar .contact-card:hover {
+  background:transparent !important;
+  color:#fff !important;
+  transform:translateX(2px);
+}
+.sidebar .contact-card:hover i { color:#b7d0c1 !important; }
+.insight-card-title::after {
+  content:"";
+  display:block;
+  width:26px;
+  height:1px;
+  margin-top:8px;
+  background:rgba(82,123,105,.28);
+}
+.insight-card { padding-top:10px !important; padding-bottom:10px !important; }
+
 </style>
 </head>
 
@@ -1068,7 +1099,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
 
 
 <section id="case-studies" class="section case-studies-section">
-<div class="section-eyebrow">A FEW EXAMPLES</div><h2>Selected work<span class="heading-period">.</span></h2>
+<div class="section-eyebrow">A FEW EXAMPLES</div><h2>Selected work &amp; Business Impact<span class="heading-period">.</span></h2>
 <p class="section-lede">A closer look at the engineering challenges, leadership choices and outcomes behind the work.</p>
 <div class="hero-proof case-proof-grid">
 <div><strong>20</strong><span>Years in engineering</span></div>
