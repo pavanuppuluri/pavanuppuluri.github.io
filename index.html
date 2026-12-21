@@ -897,6 +897,17 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 .sidebar .contact-card:hover{background:rgba(255,255,255,.07);color:#fff}
 @media(max-width:900px){.sidebar .header-info{flex:initial}.sidebar h1{font-size:15px}.sidebar p.role{font-size:8px}}
 
+
+/* Urban Minimal horizontal-navigation visual system */
+:root{--paper:#f5f7f9;--ink:#111827;--accent:#2563eb;--line:#dce3eb;--navy:#111827}
+body{background:#f5f7f9;color:var(--ink)}.container{display:block}
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:26px;padding:13px clamp(20px,3vw,52px);background:#fff;border-bottom:1px solid #dce3eb;box-shadow:0 3px 16px rgba(15,23,42,.04)}
+.brand-lockup{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none;color:#111827}.brand-lockup .profile-pic{width:42px;height:42px;border-radius:8px}.brand-copy{display:flex;flex-direction:column;line-height:1.2}.brand-copy strong{font:800 13px Manrope,sans-serif;white-space:nowrap}.brand-copy small{font-size:9px;color:#64748b;margin-top:4px}
+.topbar .nav{display:flex;align-items:center;justify-content:flex-end;gap:3px;flex:1;min-width:0;flex-wrap:wrap}.topbar .nav-item{padding:10px 9px;margin:0;border-radius:5px;color:#334155;font-size:11px;font-weight:700;white-space:nowrap}.topbar .nav-item:hover{background:#eff6ff;color:#1d4ed8}.topbar .nav-item i,.topbar .nav-label{display:none}.topbar .nav-group{display:contents}
+.topbar-contact{display:flex;gap:8px;flex:none}.topbar-contact a{font-size:10px;font-weight:700;text-decoration:none;color:#fff;background:#1d4ed8;padding:9px 12px;border-radius:4px}
+.content{max-width:1320px;margin:0 auto;padding:0 clamp(24px,4vw,68px) 80px}
+@media(max-width:1100px){.topbar{flex-wrap:wrap}.topbar .nav{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto}.topbar-contact{margin-left:auto}}
+@media(max-width:600px){.topbar{padding:11px 14px}.brand-copy strong{font-size:11px}.topbar-contact{display:none}.topbar .nav-item{font-size:10px;padding:8px}.content{padding:0 16px 60px}}
 </style>
 </head>
 
@@ -904,52 +915,27 @@ html{scroll-behavior:smooth;scroll-padding-top:28px}body{font-family:'DM Sans',s
 
 <div class="container">
 
-  <aside class="sidebar">
-    <div class="header">
+  <header class="topbar">
+    <a class="brand-lockup" href="#home" aria-label="Pavan Kumar Uppuluri home">
       <img src="1786270836156.png" alt="Pavan Kumar Uppuluri" class="profile-pic">
-      <div class="header-info">
-        <h1>Pavan Kumar Uppuluri</h1>
-        <p class="role">Senior Engineering Manager <br> <span style="color: #e2e8f0; font-size: 12px; font-weight: 400; text-transform: none;">CBRE</span></p>
-      </div>
-    </div>
-
+      <span class="brand-copy"><strong>Pavan Kumar Uppuluri</strong><small>Senior Engineering Manager · CBRE</small></span>
+    </a>
     <nav class="nav" aria-label="Main navigation">
-      <span class="nav-label">Portfolio</span>
-      <a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> Leadership</a>
-      <a href="#case-studies" class="nav-item"><i class="fa-solid fa-compass"></i> Selected Work</a>
-      <a href="#skills" class="nav-item"><i class="fa-solid fa-layer-group"></i> Competencies</a>
-      <a href="#experience" class="nav-item"><i class="fa-solid fa-briefcase"></i> Experience</a>
-      <a href="#certifications" class="nav-item"><i class="fa-solid fa-award"></i> Certifications</a>
-      <div class="nav-group sidebar-articles">
-        <span class="nav-label">Thought leadership</span>
-        <a href="#articles" class="nav-item"><i class="fa-solid fa-book-open"></i> Articles &amp; Perspectives</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-system-design">System Design &amp; Architecture</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-leadership">Leadership</a>
-        <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-ai">AI</a>
-      </div>
+      <a href="#about" class="nav-item">Leadership</a>
+      <a href="#case-studies" class="nav-item">Selected Work</a>
+      <a href="#skills" class="nav-item">Competencies</a>
+      <a href="#experience" class="nav-item">Experience</a>
+      <a href="#certifications" class="nav-item">Certifications</a>
+      <a href="#articles" class="nav-item">Articles</a>
+      <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-system-design">Architecture</a>
+      <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-leadership">Leadership</a>
+      <a href="#articles" class="nav-item article-tab-jump" data-tab-target="articles-ai">AI</a>
     </nav>
-
-    <div class="contact-info">
-      <a href="tel:+919492068324" class="contact-card">
-        <i class="fa-solid fa-phone"></i> +91-94920-68324
-      </a>
-      <a href="mailto:p.kumaru.1985@gmail.com" class="contact-card">
-        <i class="fa-solid fa-envelope"></i> p.kumaru.1985@gmail.com
-      </a>
-      <a href="https://www.linkedin.com/in/pavanuppuluri1985" target="_blank" class="contact-card">
-        <i class="fa-brands fa-linkedin"></i> @pavanuppuluri1985
-      </a>
-      <a href="https://github.com/pavanuppuluri" target="_blank" class="contact-card">
-        <i class="fa-brands fa-github"></i> @pavanuppuluri
-      </a>
-      <!-- <a href="https://raw.githubusercontent.com/pavanuppuluri/pavanuppuluri.github.io/master/Pavan_Kumar_Uppuluri_Senior_Engineering_Manager.pdf" 
-   download="Pavan_Uppuluri_Senior_Engineering_Manager.pdf"
-   class="contact-card"
-   title="Download My Profile">
-  <i class="fa-solid fa-download"></i> Download Profile
-</a> -->
+    <div class="topbar-contact">
+      <a href="mailto:p.kumaru.1985@gmail.com" aria-label="Email">Email</a>
+      <a href="https://www.linkedin.com/in/pavanuppuluri1985" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
     </div>
-  </aside>
+  </header>
 
 <main class="content">
 <section id="home" class="hero-section">
