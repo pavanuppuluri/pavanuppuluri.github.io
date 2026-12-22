@@ -1029,6 +1029,32 @@ body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink)}
   color: #365747;
 }
 
+
+
+/* SIDEBAR TYPE REFINEMENT — improve navigation and contact readability */
+.sidebar .nav-item {
+  font-size: 13px;
+}
+.sidebar .sidebar-articles .nav-item:not(:first-of-type) {
+  font-size: 12px;
+}
+.sidebar .contact-card {
+  font-size: 11px;
+}
+.sidebar p.role {
+  font-size: 9.5px;
+  line-height: 1.45;
+}
+@media (max-width: 900px) {
+  .sidebar .nav-item,
+  .sidebar .sidebar-articles .nav-item:not(:first-of-type) {
+    font-size: 13px;
+  }
+  .sidebar .contact-card {
+    font-size: 11px;
+  }
+}
+
 </style>
 </head>
 
