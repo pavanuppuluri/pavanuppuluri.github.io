@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="circle"><circle cx="32" cy="32" r="31"/></clipPath></defs>
+  <circle cx="32" cy="32" r="32" fill="#f7f7f4"/>
+  <image href="1786270836156.png" x="0" y="0" width="64" height="64" preserveAspectRatio="xMidYMin slice" clip-path="url(#circle)"/>
+</svg>
