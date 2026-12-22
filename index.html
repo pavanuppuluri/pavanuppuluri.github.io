@@ -1543,7 +1543,7 @@ document.querySelectorAll('.collapsible').forEach(button => {
   const systemLinks = Array.from(articlesSection.querySelectorAll('#articles-system-design a'));
   const leadershipLinks = Array.from(articlesSection.querySelectorAll('#articles-leadership a'));
 
-  const aiPattern = /\bAI\b|prompt|confusion matrix/i;
+  const aiPattern = /\bAI\b|prompt|confusion matrix|agent/i;
   const aiLinks = allLinks.filter(link => aiPattern.test(getTitle(link)));
   const aiHrefs = new Set(aiLinks.map(link => link.href));
 
